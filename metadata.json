@@ -1,0 +1,7 @@
+{
+  "name": "PitchPerfect AI",
+  "description": "An AI-powered investor interface that watches your screen share, listens to your pitch, and provides real-time audible feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
